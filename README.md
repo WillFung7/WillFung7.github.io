@@ -1,5 +1,9 @@
 # WillFung7.github.io
 
-An incomplete website of my physics research-related topics. I tried to make it interactive.
+Repository of interactive information on my current research.
 
-Website is here if you are curious lol: [https://willfung7.github.io/](https://willfung7.github.io/)
+Website link: [https://willfung7.github.io/](https://willfung7.github.io/)
+
+# Status
+
+Currently in development
