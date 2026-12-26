@@ -6,6 +6,18 @@ title: "Home"
 nav_order: 1
 ---
 
-Welcome to my site. This site is mainly used for documenting my accelerator physics PhD research at MSU, as well as including other related accelerator-based topics. I work on luminosity optimization at the Relativistic Heavy Ion Collider (RHIC), Beam-Based Modeling techiniques, as well as Machine Learning techniques to improve modeling elements. 
+Welcome to my Site! (Check out the about page for more details)
 
-I also wanted to make things interactive not only for myself and my own understanding but also for other users to get a feel for certain topics, systems, and dynamics in accelerator physics systems without having to code it or imagine it themselves and also look at all the math behind it.
+<!-- <figure>
+  <img src="/assets/images/Tune_Map_Cover.png" alt="tune_map_cover" width="800">
+</figure> -->
+
+<!-- <video width="100%" controls preload="metadata">
+  <source src="{{ '/assets/videos/single_particle_ac_sextupole.mp4' | relative_url }}" type="video/mp4">
+  Your browser does not support the video tag.
+</video> -->
+
+<img
+  src="{{ '/assets/videos/Single_particle_AC_Skew_Sextupole.gif' | relative_url }}"
+  width="100%"
+  alt="Single-particle AC sextupole phase-space animation">

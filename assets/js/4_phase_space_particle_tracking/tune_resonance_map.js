@@ -186,15 +186,25 @@ function getNearestResonances(x, y, lines, nNearest = 3) {
 }
 
 function computeStabilityMetric(x, y, lines) {
-  const nearest = getNearestResonances(x, y, lines, 1)[0];
-  const dMin = nearest.distance;
+  const nearest = getNearestResonances(x, y, lines, 3);
 
-  const scale = 0.05;
-  const score = Math.max(0, Math.min(100, 100 * dMin / scale));
+  const eps = 1e-4;
+  const alpha = 1.0;   // order weighting exponent
+  const A = 0.02;      // display scaling
+
+  let danger = 0;
+  for (const r of nearest) {
+    const weight = 1 / Math.pow(r.order, alpha);
+    danger += weight / (r.distance + eps);
+  }
+
+  const clearanceScore = 100 / (1 + A * danger);
 
   return {
-    dMin: dMin,
-    score: score,
+    nearest: nearest,
+    danger: danger,
+    score: clearanceScore,
+    dMin: nearest[0]?.distance ?? null,
   };
 }
 
